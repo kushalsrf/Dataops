@@ -1,0 +1,16 @@
+{
+  "dashboard": {
+    "id": null,
+    "title": "CodeOps App Overview",
+    "panels": [
+      {
+        "type": "graph",
+        "title": "CPU Usage"
+      },
+      {
+        "type": "graph",
+        "title": "Request Latency"
+      }
+    ]
+  }
+}

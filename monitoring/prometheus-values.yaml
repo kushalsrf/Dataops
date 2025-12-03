@@ -1,0 +1,8 @@
+alertmanager:
+  enabled: true
+prometheus:
+  prometheusSpec:
+    serviceMonitorSelectorNilUsesHelmValues: false
+grafana:
+  enabled: true
+  adminPassword: "REPLACE_ME"

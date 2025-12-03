@@ -1,0 +1,16 @@
+replicaCount: 2
+image:
+  repository: ghcr.io/your-org/codeops-app
+  tag: latest
+service:
+  type: LoadBalancer
+  port: 80
+ingress:
+  enabled: true
+  host: codeops.example.com
+resources: {}
+hpa:
+  enabled: true
+  minReplicas: 2
+  maxReplicas: 10
+  targetCPUUtilizationPercentage: 60
